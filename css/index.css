@@ -1,0 +1,13 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+h1{
+    color: blueviolet;
+    align-items: center;
+    text-align: center;
+    padding: 250px;
+}
